@@ -147,7 +147,7 @@ html{scroll-behavior:auto}
 <div class="details rv">
 <div class="d"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg><b>TMA PAI HALL,<br>MANGALORE</b></div>
 <div class="d"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b>31.12.26</b></div>
-<div class="d"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>11 AM</b></div>
+<div class="d"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>NIKAH<br>11:00 AM</b></div>
 </div>
 </div>
 
@@ -222,9 +222,9 @@ x.beginPath();x.fillStyle="rgba(176,138,60,"+(.25+.35*Math.abs(Math.sin(q.w)))+"
 dm.innerHTML="DECEMBER".split("").map(function(c){return"<i>"+c+"</i>"}).join("");
 function run(){if(busy)return;busy=true;el.classList.remove("go");var L=dm.children;for(var i=0;i<L.length;i++)L[i].classList.remove("on");
 var t0=performance.now();
-(function f(t){if(t-t0<1800){dn.textContent=String(Math.floor(Math.random()*32)).padStart(2,"0");requestAnimationFrame(f)}else{dn.textContent="31";
-for(var i=0;i<L.length;i++)(function(j){setTimeout(function(){L[j].classList.add("on")},j*110)})(i);
-setTimeout(function(){el.classList.add("go");busy=false},L.length*110+200)}})(t0)}
+(function f(t){if(t-t0<700){dn.textContent=String(Math.floor(Math.random()*32)).padStart(2,"0");requestAnimationFrame(f)}else{dn.textContent="31";
+for(var i=0;i<L.length;i++)(function(j){setTimeout(function(){L[j].classList.add("on")},j*45)})(i);
+setTimeout(function(){el.classList.add("go");busy=false},L.length*45+120)}})(t0)}
 if(matchMedia("(prefers-reduced-motion:reduce)").matches){dn.textContent="31";[].forEach.call(dm.children,function(c){c.classList.add("on")});el.classList.add("go")}
 else{var o=new IntersectionObserver(function(e){if(e[0].isIntersecting&&!document.body.classList.contains("locked")){run();o.disconnect()}},{threshold:.6});o.observe(el);
 new MutationObserver(function(){if(!document.body.classList.contains("locked")&&el.getBoundingClientRect().top<innerHeight*.9&&!el.classList.contains("go")&&!busy){run();o.disconnect()}}).observe(document.body,{attributes:true});
